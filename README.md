@@ -115,5 +115,5 @@ AI-assisted resume production system with role-targeted variants.
 ## Contact
 
 **Ashton Valente-Feliciano**
-ashtonfeliciano@gmail.com
+280467547+ashtonfeliciano@users.noreply.github.com
 LinkedIn: linkedin.com/in/ashtonavf
